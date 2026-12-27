@@ -1,0 +1,6 @@
+{
+  "name": "Dr. B.K. Sahu Dental Clinic",
+  "description": "Public directory profile, dental treatments, clinic gallery, hours, and visit request guide for Dr. B.K. Sahu (BDS) in Bankashi, Bhadrak, Odisha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
